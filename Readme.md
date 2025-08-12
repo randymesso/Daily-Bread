@@ -10,6 +10,7 @@ We collect the following types of information:
     •    Personal Information: When you create an account, we may collect your name, email address, and optional profile information to personalize your experience.
     •    App Usage Data: We collect anonymous usage data, such as which tabs you interact with (e.g., Study, Engage, Explore), the duration of your sessions, trivia progress, and error logs. This helps us improve and personalize the App.
     •    User Content: Any content you create (e.g., saved prayers, notes, highlights, quiz answers) may be stored in your account or on your device, depending on the feature.
+    •    Purchase Information: If you choose to support the App through in-app purchases (such as optional tips/donations), Apple processes the payment on our behalf. We do not receive your full payment details, but we may receive confirmation of the transaction and the amount selected for record-keeping and feature activation.
 
 
 2. How We Use Your Information
@@ -18,6 +19,7 @@ We use the information we collect to:
     •    Create and manage your user account.
     •    Provide access to features like daily verses, trivia games, study tools, and worship music.
     •    Improve app performance and user experience.
+    •    Process and acknowledge optional tips/donations made through in-app purchases.
     •    Communicate with you (e.g., updates, encouragement, or support-related messages).
     •    Respond to customer service requests and support needs.
 
